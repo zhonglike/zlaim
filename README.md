@@ -1,5 +1,7 @@
 # ZLAIM
 
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+
 小型多模态 AI 对话模型研发项目：小体积、低延迟、自然情绪化对话、理解幽默与中文网络梗、可配置人格，GGUF 本地推理部署。只做模型本身，不做聊天 App。
 
 ## 当前发布：ZLAIM-Chat 0.6B V1
